@@ -1,0 +1,26 @@
+{
+  "model_type": "XGBoost (Tuned)",
+  "features": [
+    "NDVI_mean",
+    "NDVI_max",
+    "EVI_mean",
+    "EVI_max",
+    "NDVI_EVI_ratio",
+    "NDVI_range",
+    "EVI_range",
+    "Composite_VI",
+    "NDVI_vigor",
+    "NDVI_stability",
+    "EVI_stability",
+    "Year_normalized",
+    "Image_coverage",
+    "State_encoded",
+    "NDVI_EVI_interaction",
+    "Range_interaction"
+  ],
+  "performance": {
+    "test_r2": 0.8784420374362193,
+    "cv_r2_mean": 0.8555655438955876
+  },
+  "date": "2025-10-29T00:54:10.160395"
+}

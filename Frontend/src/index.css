@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 195 85% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 20% 92%;
+    --secondary-foreground: 215 25% 15%;
+
+    --muted: 195 15% 94%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 145 60% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 195 20% 88%;
+    --input: 195 20% 88%;
+    --ring: 195 85% 35%;
+
+    --radius: 0.5rem;
+
+    /* Dashboard-specific tokens */
+    --yield-high: 145 65% 45%;
+    --yield-medium: 45 90% 55%;
+    --yield-low: 0 70% 50%;
+    
+    --chart-1: 195 85% 35%;
+    --chart-2: 145 60% 45%;
+    --chart-3: 45 90% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 25 85% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 215 20% 30%;
+    --sidebar-primary: 195 85% 35%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 195 15% 94%;
+    --sidebar-accent-foreground: 215 25% 15%;
+    --sidebar-border: 195 20% 88%;
+    --sidebar-ring: 195 85% 35%;
+  }
+
+  .dark {
+    --background: 215 30% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 215 25% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 215 25% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 195 75% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 25% 20%;
+    --secondary-foreground: 210 20% 95%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 60%;
+
+    --accent: 145 55% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 22%;
+    --input: 215 25% 22%;
+    --ring: 195 75% 45%;
+
+    /* Dashboard-specific tokens */
+    --yield-high: 145 60% 50%;
+    --yield-medium: 45 85% 60%;
+    --yield-low: 0 65% 55%;
+
+    --chart-1: 195 75% 45%;
+    --chart-2: 145 55% 50%;
+    --chart-3: 45 85% 60%;
+    --chart-4: 280 60% 65%;
+    --chart-5: 25 80% 60%;
+
+    --sidebar-background: 215 30% 12%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 195 75% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 215 25% 22%;
+    --sidebar-ring: 195 75% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

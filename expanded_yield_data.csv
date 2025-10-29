@@ -1,0 +1,449 @@
+Year,State,District,Yield_Tonnes_Hectare
+2015,Haryana,Ambala,4.58
+2015,Haryana,Bhiwani,3.945
+2015,Haryana,Faridabad,3.99
+2015,Haryana,Fatehabad,4.54
+2015,Haryana,Gurugram,4.3
+2015,Haryana,Hisar,4.646
+2015,Haryana,Jhajjar,3.874
+2015,Haryana,Jind,4.484
+2015,Haryana,Kaithal,4.531
+2015,Haryana,Karnal,3.444
+2015,Haryana,Kurukshetra,4.417
+2015,Haryana,Mahendragarh,4.359
+2015,Haryana,Nuh,3.963
+2015,Haryana,Palwal,4.431
+2015,Haryana,Panchkula,4.295
+2015,Haryana,Panipat,4.931
+2015,Haryana,Rewari,4.059
+2015,Haryana,Rohtak,3.907
+2015,Haryana,Sirsa,4.837
+2015,Haryana,Sonipat,4.455
+2015,Haryana,Yamunanagar,3.333
+2015,Himachal Pradesh,Bilaspur,1.548
+2015,Himachal Pradesh,Chamba,2.692
+2015,Himachal Pradesh,Hamirpur,1.121
+2015,Himachal Pradesh,Kangra,2.197
+2015,Himachal Pradesh,Kinnaur,0.995
+2015,Himachal Pradesh,Kullu,1.581
+2015,Himachal Pradesh,Lahul And Spiti,1.415
+2015,Himachal Pradesh,Mandi,1.972
+2015,Himachal Pradesh,Shimla,1.997
+2015,Himachal Pradesh,Sirmaur,1.189
+2015,Himachal Pradesh,Solan,1.243
+2015,Himachal Pradesh,Una,1.31
+2015,Punjab,Amritsar,4.479
+2015,Punjab,Barnala,4.913
+2015,Punjab,Bathinda,4.68
+2015,Punjab,Faridkot,4.701
+2015,Punjab,Fatehgarh Sahib,4.69
+2015,Punjab,Fazilka,4.493
+2015,Punjab,Ferozepur,4.585
+2015,Punjab,Gurdaspur,4.652
+2015,Punjab,Hoshiarpur,4.076
+2015,Punjab,Jalandhar,4.456
+2015,Punjab,Kapurthala,4.264
+2015,Punjab,Ludhiana,4.669
+2015,Punjab,Mansa,4.641
+2015,Punjab,Moga,4.6
+2015,Punjab,Pathankot,4.049
+2015,Punjab,Patiala,4.585
+2015,Punjab,Rupnagar,4.281
+2015,Punjab,S.A.S Nagar,4.64
+2015,Punjab,Sangrur,4.801
+2015,Punjab,Shahid Bhagat Singh Nagar,4.718
+2015,Punjab,Sri Muktsar Sahib,4.636
+2015,Punjab,Tarn Taran,4.527
+2016,Haryana,Ambala,4.506
+2016,Haryana,Bhiwani,4.322
+2016,Haryana,Faridabad,4.7
+2016,Haryana,Fatehabad,5.265
+2016,Haryana,Gurugram,4.667
+2016,Haryana,Hisar,4.757
+2016,Haryana,Jhajjar,5.086
+2016,Haryana,Jind,4.866
+2016,Haryana,Kaithal,4.977
+2016,Haryana,Karnal,5.213
+2016,Haryana,Kurukshetra,4.774
+2016,Haryana,Mahendragarh,4.72
+2016,Haryana,Nuh,4.173
+2016,Haryana,Palwal,4.371
+2016,Haryana,Panchkula,3.833
+2016,Haryana,Panipat,5.11
+2016,Haryana,Rewari,5.021
+2016,Haryana,Rohtak,4.596
+2016,Haryana,Sirsa,5.071
+2016,Haryana,Sonipat,5.128
+2016,Haryana,Yamunanagar,4.483
+2016,Himachal Pradesh,Bilaspur,0.649
+2016,Himachal Pradesh,Chamba,1.348
+2016,Himachal Pradesh,Hamirpur,0.579
+2016,Himachal Pradesh,Kangra,1.114
+2016,Himachal Pradesh,Kinnaur,1.005
+2016,Himachal Pradesh,Kullu,1.302
+2016,Himachal Pradesh,Lahul And Spiti,0.904
+2016,Himachal Pradesh,Mandi,0.727
+2016,Himachal Pradesh,Shimla,0.767
+2016,Himachal Pradesh,Sirmaur,1.317
+2016,Himachal Pradesh,Solan,1.415
+2016,Himachal Pradesh,Una,1.194
+2016,Punjab,Amritsar,4.947
+2016,Punjab,Barnala,5.491
+2016,Punjab,Bathinda,5.298
+2016,Punjab,Faridkot,5.205
+2016,Punjab,Fatehgarh Sahib,5.19
+2016,Punjab,Fazilka,4.942
+2016,Punjab,Ferozepur,5.212
+2016,Punjab,Gurdaspur,4.609
+2016,Punjab,Hoshiarpur,4.122
+2016,Punjab,Jalandhar,4.844
+2016,Punjab,Kapurthala,4.925
+2016,Punjab,Ludhiana,5.092
+2016,Punjab,Mansa,5.123
+2016,Punjab,Moga,5.276
+2016,Punjab,Pathankot,4.098
+2016,Punjab,Patiala,5.165
+2016,Punjab,Rupnagar,4.824
+2016,Punjab,S.A.S Nagar,4.7
+2016,Punjab,Sangrur,5.556
+2016,Punjab,Shahid Bhagat Singh Nagar,4.921
+2016,Punjab,Sri Muktsar Sahib,5.131
+2016,Punjab,Tarn Taran,4.789
+2017,Haryana,Ambala,4.651
+2017,Haryana,Bhiwani,4.325
+2017,Haryana,Charki Dadri,4.117
+2017,Haryana,Faridabad,4.453
+2017,Haryana,Fatehabad,5.384
+2017,Haryana,Gurugram,4.907
+2017,Haryana,Hisar,4.915
+2017,Haryana,Jhajjar,4.654
+2017,Haryana,Jind,5.047
+2017,Haryana,Kaithal,4.832
+2017,Haryana,Karnal,4.923
+2017,Haryana,Kurukshetra,4.821
+2017,Haryana,Mahendragarh,4.267
+2017,Haryana,Nuh,4.316
+2017,Haryana,Palwal,4.549
+2017,Haryana,Panchkula,3.739
+2017,Haryana,Panipat,5.185
+2017,Haryana,Rewari,4.898
+2017,Haryana,Rohtak,4.626
+2017,Haryana,Sirsa,5.062
+2017,Haryana,Sonipat,5.07
+2017,Haryana,Yamunanagar,4.783
+2017,Himachal Pradesh,Bilaspur,1.59
+2017,Himachal Pradesh,Chamba,2.692
+2017,Himachal Pradesh,Hamirpur,1.121
+2017,Himachal Pradesh,Kangra,2.2
+2017,Himachal Pradesh,Kinnaur,0.995
+2017,Himachal Pradesh,Kullu,1.581
+2017,Himachal Pradesh,Lahul And Spiti,1.415
+2017,Himachal Pradesh,Mandi,1.972
+2017,Himachal Pradesh,Shimla,1.997
+2017,Himachal Pradesh,Sirmaur,1.193
+2017,Himachal Pradesh,Solan,1.243
+2017,Himachal Pradesh,Una,1.31
+2017,Punjab,Amritsar,4.868
+2017,Punjab,Barnala,5.342
+2017,Punjab,Bathinda,5.295
+2017,Punjab,Faridkot,5.336
+2017,Punjab,Fatehgarh Sahib,5.341
+2017,Punjab,Fazilka,4.795
+2017,Punjab,Ferozepur,5.225
+2017,Punjab,Gurdaspur,4.735
+2017,Punjab,Hoshiarpur,4.336
+2017,Punjab,Jalandhar,5.065
+2017,Punjab,Kapurthala,4.843
+2017,Punjab,Ludhiana,5.143
+2017,Punjab,Mansa,5.174
+2017,Punjab,Moga,5.189
+2017,Punjab,Pathankot,4.024
+2017,Punjab,Patiala,5.272
+2017,Punjab,Rupnagar,4.866
+2017,Punjab,S.A.S Nagar,4.96
+2017,Punjab,Sangrur,5.552
+2017,Punjab,Shahid Bhagat Singh Nagar,5.0
+2017,Punjab,Sri Muktsar Sahib,5.251
+2017,Punjab,Tarn Taran,4.683
+2018,Haryana,Ambala,4.75
+2018,Haryana,Bhiwani,4.425
+2018,Haryana,Charki Dadri,5.0
+2018,Haryana,Faridabad,5.135
+2018,Haryana,Fatehabad,5.385
+2018,Haryana,Gurugram,4.953
+2018,Haryana,Hisar,4.957
+2018,Haryana,Jhajjar,4.762
+2018,Haryana,Jind,5.242
+2018,Haryana,Kaithal,4.916
+2018,Haryana,Karnal,5.641
+2018,Haryana,Kurukshetra,4.956
+2018,Haryana,Mahendragarh,4.74
+2018,Haryana,Nuh,4.542
+2018,Haryana,Palwal,4.232
+2018,Haryana,Panchkula,3.944
+2018,Haryana,Panipat,5.217
+2018,Haryana,Rewari,4.951
+2018,Haryana,Rohtak,4.568
+2018,Haryana,Sirsa,5.063
+2018,Haryana,Sonipat,4.476
+2018,Haryana,Yamunanagar,4.295
+2018,Himachal Pradesh,Bilaspur,1.65
+2018,Himachal Pradesh,Chamba,2.389
+2018,Himachal Pradesh,Hamirpur,1.19
+2018,Himachal Pradesh,Kangra,2.25
+2018,Himachal Pradesh,Kinnaur,0.988
+2018,Himachal Pradesh,Kullu,1.58
+2018,Himachal Pradesh,Lahul And Spiti,1.419
+2018,Himachal Pradesh,Mandi,1.98
+2018,Himachal Pradesh,Shimla,1.91
+2018,Himachal Pradesh,Sirmaur,1.22
+2018,Himachal Pradesh,Solan,1.24
+2018,Himachal Pradesh,Una,1.31
+2018,Punjab,Amritsar,4.815
+2018,Punjab,Barnala,5.574
+2018,Punjab,Bathinda,5.6
+2018,Punjab,Faridkot,5.345
+2018,Punjab,Fatehgarh Sahib,5.176
+2018,Punjab,Fazilka,5.058
+2018,Punjab,Ferozepur,5.401
+2018,Punjab,Gurdaspur,4.717
+2018,Punjab,Hoshiarpur,4.243
+2018,Punjab,Jalandhar,4.971
+2018,Punjab,Kapurthala,4.734
+2018,Punjab,Ludhiana,5.131
+2018,Punjab,Mansa,5.45
+2018,Punjab,Moga,5.377
+2018,Punjab,Pathankot,3.976
+2018,Punjab,Patiala,5.472
+2018,Punjab,Rupnagar,4.565
+2018,Punjab,S.A.S Nagar,4.64
+2018,Punjab,Sangrur,5.8
+2018,Punjab,Shahid Bhagat Singh Nagar,5.0
+2018,Punjab,Sri Muktsar Sahib,5.57
+2018,Punjab,Tarn Taran,4.898
+2019,Haryana,Ambala,4.182
+2019,Haryana,Bhiwani,4.186
+2019,Haryana,Charki Dadri,4.569
+2019,Haryana,Faridabad,4.195
+2019,Haryana,Fatehabad,4.854
+2019,Haryana,Gurugram,5.064
+2019,Haryana,Hisar,4.56
+2019,Haryana,Jhajjar,4.809
+2019,Haryana,Jind,4.807
+2019,Haryana,Kaithal,4.605
+2019,Haryana,Karnal,4.846
+2019,Haryana,Kurukshetra,4.712
+2019,Haryana,Mahendragarh,4.475
+2019,Haryana,Nuh,4.604
+2019,Haryana,Palwal,4.837
+2019,Haryana,Panchkula,4.17
+2019,Haryana,Panipat,4.746
+2019,Haryana,Rewari,4.406
+2019,Haryana,Rohtak,4.319
+2019,Haryana,Sirsa,4.863
+2019,Haryana,Sonipat,4.892
+2019,Haryana,Yamunanagar,4.893
+2019,Himachal Pradesh,Bilaspur,2.02
+2019,Himachal Pradesh,Chamba,2.29
+2019,Himachal Pradesh,Hamirpur,1.95
+2019,Himachal Pradesh,Kangra,2.25
+2019,Himachal Pradesh,Kinnaur,1.089
+2019,Himachal Pradesh,Kullu,1.62
+2019,Himachal Pradesh,Lahul And Spiti,1.42
+2019,Himachal Pradesh,Mandi,2.01
+2019,Himachal Pradesh,Shimla,1.81
+2019,Himachal Pradesh,Sirmaur,1.58
+2019,Himachal Pradesh,Solan,1.54
+2019,Himachal Pradesh,Una,1.51
+2019,Punjab,Amritsar,4.532
+2019,Punjab,Barnala,5.254
+2019,Punjab,Bathinda,5.418
+2019,Punjab,Faridkot,5.569
+2019,Punjab,Fatehgarh Sahib,4.4
+2019,Punjab,Fazilka,4.932
+2019,Punjab,Ferozepur,5.118
+2019,Punjab,Gurdaspur,4.173
+2019,Punjab,Hoshiarpur,4.289
+2019,Punjab,Jalandhar,5.029
+2019,Punjab,Kapurthala,4.651
+2019,Punjab,Ludhiana,5.1
+2019,Punjab,Mansa,5.392
+2019,Punjab,Moga,5.352
+2019,Punjab,Pathankot,3.95
+2019,Punjab,Patiala,4.769
+2019,Punjab,Rupnagar,4.333
+2019,Punjab,S.A.S Nagar,4.52
+2019,Punjab,Sangrur,5.766
+2019,Punjab,Shahid Bhagat Singh Nagar,5.078
+2019,Punjab,Sri Muktsar Sahib,5.458
+2019,Punjab,Tarn Taran,4.548
+2020,Haryana,Ambala,5.06
+2020,Haryana,Bhiwani,4.239
+2020,Haryana,Charki Dadri,4.988
+2020,Haryana,Faridabad,3.37
+2020,Haryana,Fatehabad,5.037
+2020,Haryana,Gurugram,4.741
+2020,Haryana,Hisar,4.972
+2020,Haryana,Jhajjar,4.531
+2020,Haryana,Jind,5.011
+2020,Haryana,Kaithal,4.949
+2020,Haryana,Karnal,5.181
+2020,Haryana,Kurukshetra,5.154
+2020,Haryana,Mahendragarh,4.841
+2020,Haryana,Nuh,4.224
+2020,Haryana,Palwal,4.445
+2020,Haryana,Panchkula,3.596
+2020,Haryana,Panipat,4.936
+2020,Haryana,Rewari,4.698
+2020,Haryana,Rohtak,4.792
+2020,Haryana,Sirsa,4.639
+2020,Haryana,Sonipat,5.019
+2020,Haryana,Yamunanagar,5.101
+2020,Himachal Pradesh,Bilaspur,1.315
+2020,Himachal Pradesh,Chamba,1.859
+2020,Himachal Pradesh,Hamirpur,1.009
+2020,Himachal Pradesh,Kangra,1.58
+2020,Himachal Pradesh,Kinnaur,1.307
+2020,Himachal Pradesh,Kullu,1.798
+2020,Himachal Pradesh,Lahul And Spiti,1.714
+2020,Himachal Pradesh,Mandi,1.713
+2020,Himachal Pradesh,Shimla,1.689
+2020,Himachal Pradesh,Sirmaur,2.104
+2020,Himachal Pradesh,Solan,2.367
+2020,Himachal Pradesh,Una,2.12
+2020,Punjab,Amritsar,4.762
+2020,Punjab,Barnala,4.802
+2020,Punjab,Bathinda,4.953
+2020,Punjab,Faridkot,5.069
+2020,Punjab,Fatehgarh Sahib,4.959
+2020,Punjab,Fazilka,4.742
+2020,Punjab,Ferozepur,4.931
+2020,Punjab,Gurdaspur,4.526
+2020,Punjab,Hoshiarpur,4.144
+2020,Punjab,Jalandhar,4.901
+2020,Punjab,Kapurthala,4.62
+2020,Punjab,Ludhiana,4.97
+2020,Punjab,Mansa,4.965
+2020,Punjab,Moga,5.147
+2020,Punjab,Pathankot,4.333
+2020,Punjab,Patiala,4.972
+2020,Punjab,Rupnagar,4.512
+2020,Punjab,S.A.S Nagar,4.371
+2020,Punjab,Sangrur,5.265
+2020,Punjab,Shahid Bhagat Singh Nagar,4.942
+2020,Punjab,Sri Muktsar Sahib,5.051
+2020,Punjab,Tarn Taran,4.706
+2021,Haryana,Ambala,4.107
+2021,Haryana,Bhiwani,4.271
+2021,Haryana,Charki Dadri,4.124
+2021,Haryana,Faridabad,3.916
+2021,Haryana,Fatehabad,4.665
+2021,Haryana,Gurugram,4.673
+2021,Haryana,Hisar,4.644
+2021,Haryana,Jhajjar,4.4
+2021,Haryana,Jind,4.66
+2021,Haryana,Kaithal,4.623
+2021,Haryana,Karnal,5.105
+2021,Haryana,Kurukshetra,4.256
+2021,Haryana,Mahendragarh,4.647
+2021,Haryana,Nuh,4.262
+2021,Haryana,Palwal,4.641
+2021,Haryana,Panchkula,3.772
+2021,Haryana,Panipat,4.632
+2021,Haryana,Rewari,4.579
+2021,Haryana,Rohtak,4.373
+2021,Haryana,Sirsa,4.293
+2021,Haryana,Sonipat,4.72
+2021,Haryana,Yamunanagar,4.51
+2021,Himachal Pradesh,Bilaspur,2.611
+2021,Himachal Pradesh,Chamba,2.037
+2021,Himachal Pradesh,Hamirpur,1.608
+2021,Himachal Pradesh,Kangra,2.229
+2021,Himachal Pradesh,Kinnaur,1.241
+2021,Himachal Pradesh,Kullu,1.992
+2021,Himachal Pradesh,Lahul And Spiti,2.247
+2021,Himachal Pradesh,Mandi,2.112
+2021,Himachal Pradesh,Shimla,2.59
+2021,Himachal Pradesh,Sirmaur,2.268
+2021,Himachal Pradesh,Solan,2.022
+2021,Himachal Pradesh,Una,2.97
+2021,Punjab,Amritsar,4.453
+2021,Punjab,Barnala,4.573
+2021,Punjab,Bathinda,4.407
+2021,Punjab,Faridkot,4.58
+2021,Punjab,Fatehgarh Sahib,3.4
+2021,Punjab,Fazilka,4.277
+2021,Punjab,Ferozepur,4.372
+2021,Punjab,Gurdaspur,4.221
+2021,Punjab,Hoshiarpur,3.622
+2021,Punjab,Jalandhar,4.224
+2021,Punjab,Kapurthala,3.991
+2021,Punjab,Ludhiana,4.275
+2021,Punjab,Malerkotla,4.332
+2021,Punjab,Mansa,4.452
+2021,Punjab,Moga,4.373
+2021,Punjab,Pathankot,3.655
+2021,Punjab,Patiala,3.884
+2021,Punjab,Rupnagar,3.615
+2021,Punjab,S.A.S Nagar,3.713
+2021,Punjab,Sangrur,4.142
+2021,Punjab,Shahid Bhagat Singh Nagar,3.868
+2021,Punjab,Sri Muktsar Sahib,4.526
+2021,Punjab,Tarn Taran,4.291
+2022,Haryana,Ambala,4.639
+2022,Haryana,Bhiwani,4.098
+2022,Haryana,Charki Dadri,3.66
+2022,Haryana,Faridabad,4.139
+2022,Haryana,Fatehabad,5.139
+2022,Haryana,Gurugram,4.499
+2022,Haryana,Hisar,4.99
+2022,Haryana,Jhajjar,4.355
+2022,Haryana,Jind,4.871
+2022,Haryana,Kaithal,4.707
+2022,Haryana,Karnal,5.385
+2022,Haryana,Kurukshetra,4.782
+2022,Haryana,Mahendragarh,4.428
+2022,Haryana,Nuh,3.897
+2022,Haryana,Palwal,4.237
+2022,Haryana,Panchkula,3.832
+2022,Haryana,Panipat,4.473
+2022,Haryana,Rewari,4.153
+2022,Haryana,Rohtak,4.17
+2022,Haryana,Sirsa,4.463
+2022,Haryana,Sonipat,4.53
+2022,Haryana,Yamunanagar,5.143
+2022,Himachal Pradesh,Bilaspur,1.315
+2022,Himachal Pradesh,Chamba,2.479
+2022,Himachal Pradesh,Hamirpur,1.319
+2022,Himachal Pradesh,Kangra,2.017
+2022,Himachal Pradesh,Kinnaur,1.29
+2022,Himachal Pradesh,Kullu,1.807
+2022,Himachal Pradesh,Lahul And Spiti,1.849
+2022,Himachal Pradesh,Mandi,1.575
+2022,Himachal Pradesh,Shimla,1.843
+2022,Himachal Pradesh,Sirmaur,2.219
+2022,Himachal Pradesh,Solan,2.141
+2022,Himachal Pradesh,Una,2.523
+2022,Punjab,Amritsar,4.788
+2022,Punjab,Barnala,5.063
+2022,Punjab,Bathinda,4.95
+2022,Punjab,Faridkot,4.376
+2022,Punjab,Fatehgarh Sahib,4.789
+2022,Punjab,Fazilka,4.625
+2022,Punjab,Ferozepur,4.801
+2022,Punjab,Gurdaspur,4.432
+2022,Punjab,Hoshiarpur,4.028
+2022,Punjab,Jalandhar,4.35
+2022,Punjab,Kapurthala,4.459
+2022,Punjab,Ludhiana,4.591
+2022,Punjab,Malerkotla,4.962
+2022,Punjab,Mansa,5.001
+2022,Punjab,Moga,4.752
+2022,Punjab,Pathankot,3.998
+2022,Punjab,Patiala,4.908
+2022,Punjab,Rupnagar,4.511
+2022,Punjab,S.A.S Nagar,4.094
+2022,Punjab,Sangrur,5.269
+2022,Punjab,Shahid Bhagat Singh Nagar,4.946
+2022,Punjab,Sri Muktsar Sahib,4.694
+2022,Punjab,Tarn Taran,4.67
